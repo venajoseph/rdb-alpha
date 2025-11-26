@@ -60,3 +60,4 @@ git status
 git add sample.env
 git commit -m "feat: add sample.env"
 git log --oneline -5
+git rebase --interactive HEAD~2
