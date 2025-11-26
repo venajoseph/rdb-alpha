@@ -54,3 +54,4 @@ touch .gitignore
 git status
 git status
 git add .gitignore
+git commit -m "feat: add .gitignore"
