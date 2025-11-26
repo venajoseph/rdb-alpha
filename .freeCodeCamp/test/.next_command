@@ -57,3 +57,4 @@ git add .gitignore
 git commit -m "feat: add .gitignore"
 touch sample.env
 git status
+git add sample.env
