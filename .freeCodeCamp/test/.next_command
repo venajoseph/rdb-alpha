@@ -18,3 +18,4 @@ git commit -m "feat: add unique reference"
 git revert HEAD
 git log --oneline
 git show
+git show HEAD~1
